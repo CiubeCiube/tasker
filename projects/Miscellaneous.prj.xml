@@ -1,0 +1,123 @@
+<TaskerData sr="" dvi="1" tv="6.7.9">
+	<Profile sr="prof5" ve="2">
+		<cdate>1792826643611</cdate>
+		<clp>true</clp>
+		<edate>1792878424185</edate>
+		<flags>8</flags>
+		<id>5</id>
+		<mid0>2</mid0>
+		<mid1>3</mid1>
+		<nme>Gps on App</nme>
+		<App sr="con0" ve="2">
+			<cls0>com.google.android.maps.MapsActivity</cls0>
+			<cls1>com.google.android.apps.adm.activities.MainActivity</cls1>
+			<cls2>com.iisrl.toilet.star.toilet_star.MainActivity</cls2>
+			<cls3>com.strava.SplashActivity</cls3>
+			<cls4>com.google.android.apps.weather.home.HomeActivity</cls4>
+			<cls5>com.android.cellbroadcastreceiver.CellBroadcastListActivity</cls5>
+			<cls6>com.thetrainline.activities.home_screen.SplashScreenActivity</cls6>
+			<cls7>com.stellariumlabs.stellarium.mobile.StellariumFree</cls7>
+			<flags>2</flags>
+			<label0>Maps</label0>
+			<label1>Find Hub</label1>
+			<label2>Where is the toilet</label2>
+			<label3>Strava</label3>
+			<label4>Weather</label4>
+			<label5>Wireless emergency alerts</label5>
+			<label6>Trainline</label6>
+			<label7>Stellarium</label7>
+			<pkg0>com.google.android.apps.maps</pkg0>
+			<pkg1>com.google.android.apps.adm</pkg1>
+			<pkg2>com.iisrl.toilet.star.toilet_star</pkg2>
+			<pkg3>com.strava</pkg3>
+			<pkg4>com.google.android.apps.weather</pkg4>
+			<pkg5>com.google.android.cellbroadcastreceiver</pkg5>
+			<pkg6>com.thetrainline</pkg6>
+			<pkg7>com.noctuasoftware.stellarium_free</pkg7>
+		</App>
+	</Profile>
+	<Profile sr="prof9" ve="2">
+		<cdate>1792826643611</cdate>
+		<clp>true</clp>
+		<edate>1797432447007</edate>
+		<flags>8</flags>
+		<id>9</id>
+		<mid0>19</mid0>
+		<mid1>19</mid1>
+		<nme>NFC On Apps</nme>
+		<App sr="con0" ve="2">
+			<cls0>com.thetrainline.activities.home_screen.SplashScreenActivity</cls0>
+			<cls1>it.nordcom.app.MainActivity</cls1>
+			<flags>2</flags>
+			<label0>Trainline</label0>
+			<label1>Trenord</label1>
+			<pkg0>com.thetrainline</pkg0>
+			<pkg1>it.nordcom.app</pkg1>
+		</App>
+	</Profile>
+	<Project sr="proj0" ve="2">
+		<cdate>1797441188312</cdate>
+		<id>83a93799-ad68-430e-beca-4c3dfddbd20d</id>
+		<name>Miscellaneous</name>
+		<pids>5,9</pids>
+		<tids>2,3,19</tids>
+		<Img sr="icon" ve="2">
+			<nme>mw_action_android</nme>
+		</Img>
+	</Project>
+	<Task sr="task19">
+		<cdate>1792843746317</cdate>
+		<edate>1797432447007</edate>
+		<id>19</id>
+		<nme>toggleNfc</nme>
+		<Action sr="act0" ve="7">
+			<code>317</code>
+			<Int sr="arg0" val="2"/>
+			<Bundle sr="arg1">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%new_state
+New State
+true if it after the action the setting is enabled, false if not&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+		</Action>
+	</Task>
+	<Task sr="task2">
+		<cdate>1774880162964</cdate>
+		<edate>1797432410882</edate>
+		<id>2</id>
+		<nme>enableGps</nme>
+		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%GpsStatus</Str>
+			<Str sr="arg1" ve="3">%GPS</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>905</code>
+			<Int sr="arg0" val="3"/>
+		</Action>
+	</Task>
+	<Task sr="task3">
+		<cdate>1774880501062</cdate>
+		<edate>1774880766527</edate>
+		<id>3</id>
+		<nme>disableGps</nme>
+		<Action sr="act0" ve="7">
+			<code>905</code>
+			<Int sr="arg0" val="0"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%GpsStatus</lhs>
+					<op>2</op>
+					<rhs>off</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+	</Task>
+</TaskerData>

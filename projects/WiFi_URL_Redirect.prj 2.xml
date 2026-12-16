@@ -1,0 +1,170 @@
+<TaskerData sr="" dvi="1" tv="6.7.9">
+	<Profile sr="prof28" ve="2">
+		<cdate>1797429895469</cdate>
+		<clp>true</clp>
+		<edate>1797429077939</edate>
+		<flags>8</flags>
+		<id>28</id>
+		<mid0>25</mid0>
+		<nme>WiFi URL Router</nme>
+		<Event sr="con0" ve="2">
+			<code>2077</code>
+			<Bundle sr="arg0"/>
+		</Event>
+	</Profile>
+	<Project sr="proj0" ve="2">
+		<cdate>1797429077939</cdate>
+		<id>9a1a1b00-35a1-40b5-97f4-8b41dfb5867a</id>
+		<name>WiFi URL Redirect</name>
+		<pids>28</pids>
+		<tids>25,26,27</tids>
+		<Img sr="icon" ve="2">
+			<sym>vpn_key_alert</sym>
+		</Img>
+	</Project>
+	<Task sr="task25">
+		<cdate>1797429077939</cdate>
+		<edate>1797429967617</edate>
+		<id>25</id>
+		<nme>WiFi Router</nme>
+		<pri>6</pri>
+		<Action sr="act0" ve="7">
+			<code>341</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3"/>
+			<Str sr="arg2" ve="3">%ssid_now</Str>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%ssid_now</lhs>
+					<op>2</op>
+					<rhs>%WIFI_SSID</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">WiFi Correct</Str>
+			<Int sr="arg1" val="5"/>
+			<Int sr="arg10" val="0"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%ssid_now</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">Tasker did not return a connected Wi-Fi SSID. If you are connected, check Tasker's Wi-Fi/location permissions and Android Location services. Continuing to the wrong-Wi-Fi page.</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3">0</Str>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">WiFi Wrong</Str>
+			<Int sr="arg1" val="5"/>
+			<Int sr="arg10" val="0"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act8" ve="7">
+			<code>38</code>
+		</Action>
+	</Task>
+	<Task sr="task26">
+		<cdate>1797429077939</cdate>
+		<edate>1797432401084</edate>
+		<id>26</id>
+		<nme>WiFi Correct</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>877</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">com.tailscale.ipn.CONNECT_VPN</Str>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3">com.tailscale.ipn</Str>
+			<Str sr="arg8" ve="3">com.tailscale.ipn.AutomationActivity</Str>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>104</code>
+			<Str sr="arg0" ve="3">%SITE_CORRECT</Str>
+			<App sr="arg1"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+		</Action>
+	</Task>
+	<Task sr="task27">
+		<cdate>1797429077939</cdate>
+		<edate>1797430984347</edate>
+		<id>27</id>
+		<nme>WiFi Wrong</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>104</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">%SITE_WRONG</Str>
+			<App sr="arg1"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>877</code>
+			<Str sr="arg0" ve="3">com.tailscale.ipn.CONNECT_VPN</Str>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3">com.tailscale.ipn</Str>
+			<Str sr="arg8" ve="3">com.tailscale.ipn.AutomationActivity</Str>
+			<Int sr="arg9" val="1"/>
+		</Action>
+	</Task>
+</TaskerData>
